@@ -18,7 +18,7 @@
 
 class Computer:
 
-    def ___init__(self):
+    def __init__(self):
         self.__maxprice=900
 
     def sell(self):
